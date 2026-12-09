@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CDEAFF"/>
+      <stop offset="50%" stop-color="#F1F9FF"/>
+      <stop offset="100%" stop-color="#DDEAF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky5)"/>
+  <!-- Masthead clearance guide for print spread photo -->
+  <rect x="44" y="44" width="712" height="120" stroke="#0284C7" stroke-opacity="0.32" stroke-dasharray="6 6"/>
+  <text x="64" y="80" font-family="monospace" font-size="11" fill="#0369A1">UPPER THIRD NEGATIVE SPACE — PRINT MASTHEAD CLEARANCE</text>
+  <rect x="44" y="196" width="712" height="278" rx="4" fill="#FFFFFF" fill-opacity="0.5" stroke="#93C5FD" stroke-opacity="0.45"/>
+  <path d="M44 420 L250 320 L480 390 L660 295 L756 350 L756 474 L44 474 Z" fill="#9BC0DF" fill-opacity="0.45"/>
+  <rect x="44" y="502" width="406" height="52" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="62" y="524" font-family="monospace" font-size="11" fill="#0284C7" font-weight="600">HNZ VISUALS • P05 EDITORIAL FEATURE</text>
+  <text x="62" y="542" font-family="monospace" font-size="11" fill="#475569">Drop-in: /public/photos/hnz-editorial-feature.jpg</text>
+</svg>

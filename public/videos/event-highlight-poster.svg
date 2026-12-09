@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="vid1" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBE8FF"/>
+      <stop offset="50%" stop-color="#EEF7FF"/>
+      <stop offset="100%" stop-color="#D7E9F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#vid1)"/>
+  <!-- Timeline Tracks Aesthetic -->
+  <rect x="44" y="384" width="872" height="112" rx="8" fill="#FFFFFF" fill-opacity="0.9" stroke="#CBD8E6"/>
+  <rect x="64" y="406" width="240" height="18" rx="3" fill="#0284C7" fill-opacity="0.82"/>
+  <rect x="312" y="406" width="186" height="18" rx="3" fill="#0EA5E9" fill-opacity="0.72"/>
+  <rect x="506" y="406" width="388" height="18" rx="3" fill="#0369A1" fill-opacity="0.72"/>
+  <rect x="64" y="434" width="420" height="14" rx="3" fill="#10B981" fill-opacity="0.55"/>
+  <rect x="494" y="434" width="400" height="14" rx="3" fill="#10B981" fill-opacity="0.38"/>
+  <line x1="364" y1="392" x2="364" y2="486" stroke="#0F172A" stroke-width="2"/>
+  <text x="64" y="476" font-family="monospace" font-size="11" fill="#475569">V01 POSTER • PREMIERE PRO / DAVINCI RESOLVE • Drop MP4 in /public/videos/</text>
+  <!-- Safe Frame Guides -->
+  <rect x="44" y="44" width="872" height="316" rx="6" stroke="#0284C7" stroke-opacity="0.28" stroke-dasharray="6 6"/>
+  <text x="66" y="80" font-family="monospace" font-size="12" fill="#0369A1" font-weight="600">REC 24FPS • COMMISSIONED EVENT HIGHLIGHT REEL</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBE8FF"/>
+      <stop offset="52%" stop-color="#EDF7FF"/>
+      <stop offset="100%" stop-color="#DCE9F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#sky1)"/>
+  <!-- Horizon & Campus Architecture Silhouette -->
+  <path d="M0 430 L210 385 L430 410 L690 365 L960 400 L960 600 L0 600 Z" fill="#C7DCEF"/>
+  <rect x="130" y="290" width="230" height="150" fill="#9BBAD6" fill-opacity="0.65"/>
+  <rect x="410" y="255" width="320" height="185" fill="#7EA6C9" fill-opacity="0.5"/>
+  <!-- Viewfinder Crop Marks -->
+  <path d="M44 74 L44 44 L74 44 M886 44 L916 44 L916 74 M44 526 L44 556 L74 556 M886 556 L916 556 L916 526" stroke="#0F172A" stroke-opacity="0.45" stroke-width="2"/>
+  <line x1="320" y1="44" x2="320" y2="556" stroke="#0F172A" stroke-opacity="0.08"/>
+  <line x1="640" y1="44" x2="640" y2="556" stroke="#0F172A" stroke-opacity="0.08"/>
+  <line x1="44" y1="200" x2="916" y2="200" stroke="#0F172A" stroke-opacity="0.08"/>
+  <line x1="44" y1="400" x2="916" y2="400" stroke="#0F172A" stroke-opacity="0.08"/>
+  <!-- Label -->
+  <rect x="64" y="486" width="390" height="50" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="82" y="508" font-family="monospace" font-size="11" fill="#0284C7" font-weight="600">HNZ VISUALS • P01 PHOTOJOURNALISM</text>
+  <text x="82" y="526" font-family="monospace" font-size="11" fill="#475569">Drop-in: /public/photos/hnz-campus-beat.jpg</text>
+</svg>

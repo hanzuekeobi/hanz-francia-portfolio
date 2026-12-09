@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="vid2" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4ECFF"/>
+      <stop offset="55%" stop-color="#F2F9FF"/>
+      <stop offset="100%" stop-color="#DDECF7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#vid2)"/>
+  <!-- Letterbox Cinema Guides -->
+  <rect x="0" y="0" width="960" height="52" fill="#0F172A" fill-opacity="0.06"/>
+  <rect x="0" y="488" width="960" height="52" fill="#0F172A" fill-opacity="0.06"/>
+  <line x1="48" y1="270" x2="912" y2="270" stroke="#0284C7" stroke-opacity="0.22" stroke-dasharray="5 5"/>
+  <rect x="52" y="396" width="520" height="68" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD8E6"/>
+  <text x="72" y="424" font-family="monospace" font-size="11" fill="#0369A1" font-weight="600">V02 • DOCUMENTARY &amp; NARRATIVE SHORT CUT</text>
+  <text x="72" y="446" font-family="monospace" font-size="11" fill="#475569">Drop poster &amp; MP4 in /public/videos/</text>
+</svg>

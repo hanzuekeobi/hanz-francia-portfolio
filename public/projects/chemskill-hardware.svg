@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#F5F9FD"/>
+  <defs>
+    <pattern id="pcb" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0369A1" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#pcb)"/>
+  <!-- Left: ChemSkill Forge JavaFX Panel -->
+  <rect x="38" y="40" width="430" height="460" rx="8" fill="#FFFFFF" stroke="#CBD8E6" stroke-width="1.5"/>
+  <text x="64" y="76" font-family="monospace" font-size="11" fill="#0369A1">CHEMSKILL FORGE • JAVA / JAVAFX</text>
+  <line x1="38" y1="96" x2="468" y2="96" stroke="#E2ECF5"/>
+  <!-- Hexagonal Molecular Diagram -->
+  <polygon points="252,162 308,194 308,258 252,290 196,258 196,194" fill="#E0F2FE" fill-opacity="0.55" stroke="#0284C7" stroke-width="2"/>
+  <circle cx="252" cy="162" r="10" fill="#0369A1"/>
+  <circle cx="308" cy="194" r="10" fill="#0284C7"/>
+  <circle cx="308" cy="258" r="10" fill="#0EA5E9"/>
+  <circle cx="252" cy="290" r="10" fill="#0369A1"/>
+  <circle cx="196" cy="258" r="10" fill="#0284C7"/>
+  <circle cx="196" cy="194" r="10" fill="#0EA5E9"/>
+  <rect x="64" y="340" width="378" height="126" rx="6" fill="#F4F8FC" stroke="#D5E3F0"/>
+  <text x="84" y="374" font-family="sans-serif" font-size="13" font-weight="600" fill="#0F172A">Interactive Chemistry Modules</text>
+  <text x="84" y="402" font-family="sans-serif" font-size="12" fill="#475569">Visual labs, formula drills &amp; guided quizzes</text>
+  <!-- Right: ESP32 & Embedded Hardware Schematic -->
+  <rect x="492" y="40" width="430" height="460" rx="8" fill="#FFFFFF" stroke="#CBD8E6" stroke-width="1.5"/>
+  <text x="518" y="76" font-family="monospace" font-size="11" fill="#0369A1">ESP32 / ARDUINO &amp; DIY ELECTRONICS</text>
+  <line x1="492" y1="96" x2="922" y2="96" stroke="#E2ECF5"/>
+  <!-- MCU Schematic Block -->
+  <rect x="616" y="156" width="182" height="148" rx="6" fill="#EFF6FC" stroke="#0369A1" stroke-width="1.5"/>
+  <text x="668" y="226" font-family="monospace" font-size="14" font-weight="700" fill="#0F172A">ESP32</text>
+  <text x="644" y="250" font-family="monospace" font-size="10" fill="#475569">COUNTER / PWM</text>
+  <!-- Pins -->
+  <line x1="572" y1="184" x2="616" y2="184" stroke="#0284C7" stroke-width="2"/>
+  <line x1="572" y1="214" x2="616" y2="214" stroke="#0284C7" stroke-width="2"/>
+  <line x1="572" y1="244" x2="616" y2="244" stroke="#0284C7" stroke-width="2"/>
+  <line x1="572" y1="274" x2="616" y2="274" stroke="#0284C7" stroke-width="2"/>
+  <line x1="798" y1="184" x2="842" y2="184" stroke="#10B981" stroke-width="2"/>
+  <line x1="798" y1="214" x2="842" y2="214" stroke="#10B981" stroke-width="2"/>
+  <line x1="798" y1="244" x2="842" y2="244" stroke="#10B981" stroke-width="2"/>
+  <line x1="798" y1="274" x2="842" y2="274" stroke="#10B981" stroke-width="2"/>
+  <rect x="518" y="340" width="378" height="126" rx="6" fill="#F4F8FC" stroke="#D5E3F0"/>
+  <text x="538" y="374" font-family="sans-serif" font-size="13" font-weight="600" fill="#0F172A">Counter Circuits &amp; Motorized Tools</text>
+  <text x="538" y="402" font-family="monospace" font-size="11" fill="#475569">Slot: /public/projects/chemskill-hardware</text>
+</svg>

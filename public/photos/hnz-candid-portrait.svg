@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" fill="none">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="720" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D7EEFF"/>
+      <stop offset="60%" stop-color="#F2F9FF"/>
+      <stop offset="100%" stop-color="#E1EEF9"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="640" fill="url(#sky2)"/>
+  <!-- Window light study frame -->
+  <rect x="96" y="76" width="528" height="440" rx="4" fill="#FFFFFF" fill-opacity="0.6" stroke="#93C5FD" stroke-opacity="0.5"/>
+  <line x1="360" y1="76" x2="360" y2="516" stroke="#0284C7" stroke-opacity="0.18"/>
+  <line x1="96" y1="296" x2="624" y2="296" stroke="#0284C7" stroke-opacity="0.18"/>
+  <circle cx="360" cy="272" r="76" fill="#BAE6FD" fill-opacity="0.55" stroke="#0284C7" stroke-opacity="0.35"/>
+  <path d="M235 468 C255 390, 465 390, 485 468" fill="#93C5FD" fill-opacity="0.35" stroke="#0369A1" stroke-opacity="0.28"/>
+  <rect x="44" y="544" width="388" height="52" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="62" y="566" font-family="monospace" font-size="11" fill="#0284C7" font-weight="600">HNZ VISUALS • P02 DOCUMENTARY PORTRAIT</text>
+  <text x="62" y="584" font-family="monospace" font-size="11" fill="#475569">Drop-in: /public/photos/hnz-candid-portrait.jpg</text>
+</svg>

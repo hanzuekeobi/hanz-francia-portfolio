@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BEE3FF"/>
+      <stop offset="48%" stop-color="#ECF7FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky4)"/>
+  <!-- Quezon mountain ridge & cloud horizon -->
+  <ellipse cx="220" cy="170" rx="170" ry="42" fill="#FFFFFF" fill-opacity="0.72"/>
+  <ellipse cx="590" cy="140" rx="150" ry="34" fill="#FFFFFF" fill-opacity="0.68"/>
+  <path d="M0 420 Q180 310 380 375 T800 330 L800 600 L0 600 Z" fill="#B6D4EC" fill-opacity="0.55"/>
+  <path d="M0 475 Q260 415 500 455 T800 435 L800 600 L0 600 Z" fill="#90B8DA" fill-opacity="0.45"/>
+  <rect x="44" y="502" width="400" height="52" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="62" y="524" font-family="monospace" font-size="11" fill="#0284C7" font-weight="600">HNZ VISUALS • P04 VISUAL ESSAY</text>
+  <text x="62" y="542" font-family="monospace" font-size="11" fill="#475569">Drop-in: /public/photos/hnz-quezon-daylight.jpg</text>
+</svg>

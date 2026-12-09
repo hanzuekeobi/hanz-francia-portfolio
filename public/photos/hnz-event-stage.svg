@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4ECFF"/>
+      <stop offset="55%" stop-color="#EFF8FF"/>
+      <stop offset="100%" stop-color="#D8E8F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky3)"/>
+  <!-- Stage beam geometry -->
+  <polygon points="180,0 320,0 480,460 60,460" fill="#FFFFFF" fill-opacity="0.45"/>
+  <polygon points="520,0 640,0 740,460 390,460" fill="#FFFFFF" fill-opacity="0.35"/>
+  <path d="M0 440 Q200 395 400 430 T800 415 L800 600 L0 600 Z" fill="#A9C8E2" fill-opacity="0.55"/>
+  <rect x="44" y="502" width="376" height="52" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="62" y="524" font-family="monospace" font-size="11" fill="#0284C7" font-weight="600">HNZ VISUALS • P03 EVENT COVERAGE</text>
+  <text x="62" y="542" font-family="monospace" font-size="11" fill="#475569">Drop-in: /public/photos/hnz-event-stage.jpg</text>
+</svg>

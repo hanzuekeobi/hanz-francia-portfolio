@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#EDF4FA"/>
+  <!-- Double Page Open Publication Spread -->
+  <rect x="56" y="48" width="848" height="504" rx="4" fill="#FFFFFF" stroke="#CBD8E6" stroke-width="1.5"/>
+  <!-- Center Spine Gutter -->
+  <line x1="480" y1="48" x2="480" y2="552" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Left Page: Full-bleed Photo + Folio -->
+  <rect x="84" y="84" width="368" height="340" rx="2" fill="#D9EEFF" stroke="#BAE6FD"/>
+  <path d="M84 360 L195 275 L310 330 L452 245 L452 424 L84 424 Z" fill="#9BC2E3" fill-opacity="0.5"/>
+  <text x="84" y="460" font-family="sans-serif" font-size="22" font-weight="700" fill="#0F172A">THE SPARK SLSU</text>
+  <text x="84" y="486" font-family="monospace" font-size="11" fill="#0369A1">DOUBLE-PAGE FEATURE SPREAD • 2024–2025</text>
+  <text x="84" y="528" font-family="monospace" font-size="10" fill="#64748B">014</text>
+  <!-- Right Page: 3-Column Editorial Copy -->
+  <rect x="512" y="84" width="356" height="24" rx="3" fill="#0F172A"/>
+  <rect x="512" y="122" width="260" height="12" rx="3" fill="#0284C7" fill-opacity="0.65"/>
+  <!-- Pull Quote -->
+  <rect x="512" y="158" width="356" height="72" rx="4" fill="#F4F8FC" stroke="#D5E3F0"/>
+  <line x1="512" y1="158" x2="512" y2="230" stroke="#0284C7" stroke-width="4"/>
+  <!-- Text Columns -->
+  <rect x="512" y="256" width="166" height="10" rx="2" fill="#CBD8E6"/>
+  <rect x="512" y="278" width="154" height="10" rx="2" fill="#DCE7F2"/>
+  <rect x="512" y="300" width="166" height="10" rx="2" fill="#DCE7F2"/>
+  <rect x="512" y="322" width="140" height="10" rx="2" fill="#DCE7F2"/>
+  <rect x="702" y="256" width="166" height="10" rx="2" fill="#CBD8E6"/>
+  <rect x="702" y="278" width="160" height="10" rx="2" fill="#DCE7F2"/>
+  <rect x="702" y="300" width="148" height="10" rx="2" fill="#DCE7F2"/>
+  <rect x="702" y="322" width="166" height="10" rx="2" fill="#DCE7F2"/>
+  <text x="512" y="486" font-family="monospace" font-size="11" fill="#475569">Slot: /public/layouts/spark-feature-spread.png</text>
+  <text x="844" y="528" font-family="monospace" font-size="10" fill="#64748B">015</text>
+</svg>
