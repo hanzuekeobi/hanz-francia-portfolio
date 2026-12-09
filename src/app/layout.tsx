@@ -1,40 +1,32 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { ModeProvider } from "@/context/ModeContext";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Hanz Kirby R. Francia — Computer Engineering Senior & Visual Storyteller",
+  title: "Hanz Kirby R. Francia — Computer Engineering & Visual Media",
   description:
-    "Personal portfolio of Hanz Kirby R. Francia showcasing geospatial machine learning, Java and full-stack software development, hardware prototypes, HNZ Visuals photojournalism, video editing, and editorial layout design.",
+    "Dual-world portfolio of Hanz Kirby R. Francia: Minimalist Computer Engineering systems and HNZ Studio OS creative showcase.",
   openGraph: {
-    title: "Hanz Kirby R. Francia — Computer Engineering Senior • Visual Storyteller",
+    title: "Hanz Kirby R. Francia — Engineering & Creatives",
     description:
-      "Dual-discipline editorial studio bridging Computer Engineering systems and Visual Media storytelling.",
+      "Computer Engineering Senior & Visual Storyteller from Quezon Province, Philippines.",
     type: "website",
   },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" data-mode="all" suppressHydrationWarning>
+    <html lang="en">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Caveat:wght@500;600&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="overflow-x-clip antialiased selection:bg-sky-200 selection:text-slate-950">
-        {/* Static cross-fading daylight atmosphere layers */}
-        <div className="atmosphere-backdrop" aria-hidden="true">
-          <div className="atmosphere-layer atmosphere-all" />
-          <div className="atmosphere-layer atmosphere-engineering" />
-          <div className="atmosphere-layer atmosphere-creative" />
-        </div>
-
-        <ModeProvider>{children}</ModeProvider>
+      <body className="antialiased selection:bg-sky-200 selection:text-slate-950">
+        {children}
       </body>
     </html>
   );
