@@ -13,12 +13,14 @@ const MODE_OPTIONS: { value: PortfolioMode; label: string }[] = [
 export function Navbar() {
   const { mode, setMode } = useMode();
 
+  const shellRadius = mode === "engineering" ? "rounded-[6px]" : "rounded-[24px] md:rounded-full";
+
   const switcherTrackClass =
     mode === "engineering"
-      ? "rounded-[4px] border-[#CBD8E6] bg-[#EEF4F9]"
+      ? "rounded-[4px] border-[#C3D4E5] bg-[#EAF2F8]"
       : mode === "creative"
         ? "rounded-full border-sky-200/90 bg-sky-50/95 shadow-[inset_0_1px_2px_rgba(2,132,199,0.12)]"
-        : "rounded-full border-[#D5E3F0] bg-[#ECF3FA]";
+        : "rounded-full border-[#D4E2EF] bg-[#ECF3FA]";
 
   const getOptionButtonClass = (isActive: boolean) => {
     const base =
@@ -42,9 +44,11 @@ export function Navbar() {
   };
 
   return (
-    <header className="editorial-nav sticky top-0 z-50 border-b border-[var(--border-hairline)] bg-[rgba(255,255,255,0.88)] backdrop-blur-[16px]">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between gap-4">
+    <header className="sticky top-3 z-50 px-3 sm:px-6">
+      <div
+        className={`editorial-nav-pill mx-auto max-w-6xl bg-[rgba(255,255,255,0.88)] px-4 backdrop-blur-[16px] sm:px-6 ${shellRadius}`}
+      >
+        <div className="flex h-14 items-center justify-between gap-4 sm:h-[60px]">
           {/* Left: Clean Wordmark */}
           <a
             href="#top"
@@ -85,10 +89,7 @@ export function Navbar() {
           </div>
 
           {/* Right: Anchor Links + Resume Button */}
-          <nav
-            aria-label="Primary sections"
-            className="flex items-center gap-4 sm:gap-6"
-          >
+          <nav aria-label="Primary sections" className="flex items-center gap-4 sm:gap-5">
             <a
               href="#work"
               className="hidden text-sm font-medium text-[var(--text-muted)] transition-colors hover:text-[var(--text-primary)] sm:inline-block"
@@ -113,10 +114,10 @@ export function Navbar() {
               rel="noopener noreferrer"
               className={`inline-flex items-center gap-1 border px-3 py-1.5 text-xs font-medium text-[var(--text-primary)] transition-all duration-200 sm:text-sm ${
                 mode === "engineering"
-                  ? "rounded-[4px] border-[#CBD8E6] bg-white font-mono hover:border-[#0369A1] hover:text-[#0369A1]"
+                  ? "rounded-[4px] border-[#C3D4E5] bg-white font-mono hover:border-[#0369A1] hover:text-[#0369A1]"
                   : mode === "creative"
-                    ? "rounded-full border-white/90 bg-white/80 shadow-[0_2px_10px_rgba(2,132,199,0.10),inset_0_1px_0_rgba(255,255,255,0.95)] ring-1 ring-sky-300/40 hover:bg-white"
-                    : "rounded-full border-[#D5E3F0] bg-white hover:border-[#0284C7] hover:text-[#0284C7]"
+                    ? "rounded-full border-white/95 bg-white/90 shadow-[0_2px_10px_rgba(2,132,199,0.1),inset_0_1px_0_rgba(255,255,255,0.95)] ring-1 ring-sky-300/45 hover:bg-white"
+                    : "rounded-full border-[#D4E2EF] bg-white hover:border-[#0284C7] hover:text-[#0284C7]"
               }`}
             >
               <span>Resume</span>
@@ -126,7 +127,7 @@ export function Navbar() {
         </div>
 
         {/* Mobile Mode Switcher Row */}
-        <div className="flex items-center justify-between border-t border-[var(--border-hairline)] py-2.5 md:hidden">
+        <div className="flex items-center justify-between border-t border-[var(--border-hairline)] py-2 md:hidden">
           <div
             role="radiogroup"
             aria-label="Portfolio discipline mode"

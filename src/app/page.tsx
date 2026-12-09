@@ -1,7 +1,9 @@
 import { CredentialsLedger } from "@/components/CredentialsLedger";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
+import { InteractiveSkillsBand } from "@/components/InteractiveSkillsBand";
 import { Navbar } from "@/components/Navbar";
+import { StudioStatusDock } from "@/components/StudioStatusDock";
 import { WorkShowcase } from "@/components/WorkShowcase";
 
 export default function HomePage() {
@@ -19,10 +21,12 @@ export default function HomePage() {
       <main>
         <Hero />
         <WorkShowcase />
+        <InteractiveSkillsBand />
         <CredentialsLedger />
       </main>
 
       <Footer />
+      <StudioStatusDock />
     </div>
   );
 }

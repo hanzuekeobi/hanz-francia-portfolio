@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Hanz Kirby R. Francia — Computer Engineering Senior • Visual Storyteller",
     description:
-      "Dual-discipline portfolio bridging Computer Engineering systems and Visual Media storytelling.",
+      "Dual-discipline editorial studio bridging Computer Engineering systems and Visual Media storytelling.",
     type: "website",
   },
 };
@@ -22,11 +22,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="antialiased selection:bg-sky-200 selection:text-slate-950">
+      <body className="overflow-x-clip antialiased selection:bg-sky-200 selection:text-slate-950">
         {/* Static cross-fading daylight atmosphere layers */}
         <div className="atmosphere-backdrop" aria-hidden="true">
           <div className="atmosphere-layer atmosphere-all" />

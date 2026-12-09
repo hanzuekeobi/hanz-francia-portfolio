@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <defs>
+    <linearGradient id="portraitSky" x1="0" y1="0" x2="400" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBE8FF"/>
+      <stop offset="55%" stop-color="#EFF8FF"/>
+      <stop offset="100%" stop-color="#D9ECFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="460" fill="url(#portraitSky)"/>
+  <!-- Viewfinder Crop Corner Marks -->
+  <path d="M24 54 L24 24 L54 24 M346 24 L376 24 L376 54 M24 406 L24 436 L54 436 M346 436 L376 436 L376 406" stroke="#0369A1" stroke-opacity="0.45" stroke-width="2"/>
+  <line x1="200" y1="185" x2="200" y2="215" stroke="#0369A1" stroke-opacity="0.3" stroke-width="1.5"/>
+  <line x1="185" y1="200" x2="215" y2="200" stroke="#0369A1" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Minimalist Editorial Silhouette -->
+  <circle cx="200" cy="172" r="58" fill="#0F172A" fill-opacity="0.12" stroke="#0369A1" stroke-opacity="0.32" stroke-width="1.5"/>
+  <path d="M96 364 C112 284, 288 284, 304 364" fill="#0F172A" fill-opacity="0.10" stroke="#0369A1" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- Camera Stamp -->
+  <rect x="34" y="380" width="332" height="44" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="50" y="400" font-family="monospace" font-size="10" fill="#0369A1" font-weight="600">PORTRAIT SLOT • PRESS PASS</text>
+  <text x="50" y="415" font-family="monospace" font-size="9.5" fill="#475569">/public/photos/hanz-portrait.jpg</text>
+</svg>

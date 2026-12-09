@@ -13,8 +13,9 @@ Update `imageSrc` (and optionally add `repoUrl` / `demoUrl`) in `ENGINEERING_PRO
 - `public/projects/k-chingu.png`
 - `public/projects/chemskill-hardware.png`
 
-## 3. HNZ Visuals Photography (`public/photos/`)
-Update `src`, `caption`, `storyContext`, and `shootNotes` in `PHOTO_GALLERY` inside `src/data/portfolio.ts`:
+## 3. Press Pass Portrait & HNZ Visuals Photography (`public/photos/`)
+Update `portraitSrc` (for the interactive Press Pass lanyard) and `PHOTO_GALLERY` entries inside `src/data/portfolio.ts`:
+- `public/photos/hanz-portrait.jpg` *(Press Pass lanyard portrait)*
 - `public/photos/hnz-campus-beat.jpg`
 - `public/photos/hnz-candid-portrait.jpg`
 - `public/photos/hnz-event-stage.jpg`

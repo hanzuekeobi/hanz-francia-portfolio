@@ -3,12 +3,14 @@
 @theme inline {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 :root {
   --font-jakarta: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-instrument: "Instrument Serif", Georgia, "Times New Roman", serif;
   --font-jetbrains: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
@@ -28,22 +30,22 @@ html[data-mode="all"] {
     rgba(244, 248, 252, 0) 70%
   );
   --bg-surface: #ffffff;
-  --bg-surface-subtle: #eef5fb;
+  --bg-surface-subtle: #eaf3fb;
   --bg-nav: rgba(255, 255, 255, 0.9);
   --backdrop-blur: none;
   --border-surface: 1px solid #d5e3f0;
   --border-color-surface: #d5e3f0;
-  --border-hairline: #dce7f2;
+  --border-hairline: #d4e2ef;
   --ring-surface-outer: 0 0 0 0 transparent;
-  --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.03);
-  --shadow-card-hover: 0 8px 24px rgba(2, 132, 199, 0.08);
+  --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.04);
+  --shadow-card-hover: 0 10px 28px rgba(2, 132, 199, 0.1);
   --radius-card: 10px;
   --radius-control: 9999px;
   --accent-primary: #0284c7;
   --accent-primary-hover: #0369a1;
   --accent-secondary: #0f172a;
-  --accent-soft-bg: rgba(2, 132, 199, 0.08);
-  --accent-soft-border: rgba(2, 132, 199, 0.2);
+  --accent-soft-bg: rgba(2, 132, 199, 0.09);
+  --accent-soft-border: rgba(2, 132, 199, 0.22);
   --text-primary: #0f172a;
   --text-muted: #475569;
 }
@@ -52,63 +54,63 @@ html[data-mode="engineering"] {
   --bg-canvas: #f9fbfd;
   --bg-canvas-solid: #f9fbfd;
   --bg-pattern:
-    linear-gradient(to right, rgba(3, 105, 161, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(3, 105, 161, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(3, 105, 161, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(3, 105, 161, 0.05) 1px, transparent 1px);
   --bg-surface: #ffffff;
-  --bg-surface-subtle: #f1f6fa;
+  --bg-surface-subtle: #eff5fa;
   --bg-nav: rgba(249, 251, 253, 0.96);
   --backdrop-blur: none;
-  --border-surface: 1px solid #cbd8e6;
-  --border-color-surface: #cbd8e6;
-  --border-hairline: #cbd8e6;
+  --border-surface: 1px solid #c3d4e5;
+  --border-color-surface: #c3d4e5;
+  --border-hairline: #c3d4e5;
   --ring-surface-outer: 0 0 0 0 transparent;
   --shadow-card: none;
-  --shadow-card-hover: 0 0 0 1px rgba(3, 105, 161, 0.35);
+  --shadow-card-hover: 0 0 0 1px rgba(3, 105, 161, 0.42);
   --radius-card: 4px;
   --radius-control: 4px;
   --accent-primary: #0369a1;
   --accent-primary-hover: #075985;
   --accent-secondary: #334155;
-  --accent-soft-bg: rgba(3, 105, 161, 0.07);
-  --accent-soft-border: rgba(3, 105, 161, 0.24);
+  --accent-soft-bg: rgba(3, 105, 161, 0.08);
+  --accent-soft-border: rgba(3, 105, 161, 0.26);
   --text-primary: #0b1324;
   --text-muted: #475569;
 }
 
 html[data-mode="creative"] {
-  --bg-canvas: linear-gradient(180deg, #d6eeff 0%, #eff8ff 42%, #ffffff 100%);
+  --bg-canvas: linear-gradient(180deg, #cbe9ff 0%, #eff8ff 42%, #ffffff 100%);
   --bg-canvas-solid: #eff8ff;
   --bg-pattern:
-    radial-gradient(62% 38% at 14% 8%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 70%),
-    radial-gradient(54% 34% at 86% 12%, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0) 68%),
-    radial-gradient(70% 40% at 50% 34%, rgba(224, 242, 254, 0.55) 0%, rgba(255, 255, 255, 0) 72%);
-  --bg-surface: rgba(255, 255, 255, 0.72);
-  --bg-surface-subtle: rgba(255, 255, 255, 0.56);
+    radial-gradient(62% 38% at 14% 8%, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0) 70%),
+    radial-gradient(54% 34% at 86% 12%, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0) 68%),
+    radial-gradient(70% 40% at 50% 34%, rgba(224, 242, 254, 0.6) 0%, rgba(255, 255, 255, 0) 72%);
+  --bg-surface: rgba(255, 255, 255, 0.74);
+  --bg-surface-subtle: rgba(255, 255, 255, 0.58);
   --bg-nav: rgba(255, 255, 255, 0.88);
-  --backdrop-blur: blur(14px) saturate(140%);
-  --border-surface: 1px solid rgba(255, 255, 255, 0.85);
-  --border-color-surface: rgba(255, 255, 255, 0.85);
-  --border-hairline: rgba(14, 165, 233, 0.22);
-  --ring-surface-outer: 0 0 0 1px rgba(14, 165, 233, 0.22);
+  --backdrop-blur: blur(16px) saturate(145%);
+  --border-surface: 1px solid rgba(255, 255, 255, 0.88);
+  --border-color-surface: rgba(255, 255, 255, 0.88);
+  --border-hairline: rgba(14, 165, 233, 0.24);
+  --ring-surface-outer: 0 0 0 1px rgba(14, 165, 233, 0.24);
   --shadow-card:
-    0 10px 30px rgba(2, 132, 199, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    0 12px 32px rgba(2, 132, 199, 0.11),
+    inset 0 1px 0 rgba(255, 255, 255, 0.94);
   --shadow-card-hover:
-    0 14px 36px rgba(2, 132, 199, 0.16),
+    0 16px 40px rgba(2, 132, 199, 0.18),
     inset 0 1px 0 rgba(255, 255, 255, 0.98);
   --radius-card: 18px;
   --radius-control: 9999px;
   --accent-primary: #0ea5e9;
   --accent-primary-hover: #0284c7;
   --accent-secondary: #10b981;
-  --accent-soft-bg: rgba(14, 165, 233, 0.11);
-  --accent-soft-border: rgba(14, 165, 233, 0.28);
+  --accent-soft-bg: rgba(14, 165, 233, 0.12);
+  --accent-soft-border: rgba(14, 165, 233, 0.3);
   --text-primary: #0f172a;
   --text-muted: #334155;
 }
 
 /* ==========================================================================
-   Base Document & Atmospheric Layers
+   Base Document & Cross-Fading Atmospheric Layers
    ========================================================================== */
 
 html {
@@ -130,7 +132,6 @@ body {
     color 250ms ease;
 }
 
-/* Cross-fading static atmosphere layers (zero floating blobs, pure daylight) */
 .atmosphere-backdrop {
   position: fixed;
   inset: 0;
@@ -143,31 +144,33 @@ body {
   position: absolute;
   inset: 0;
   opacity: 0;
-  transition: opacity 300ms ease;
+  transition: opacity 320ms ease;
 }
 
 .atmosphere-all {
   background-color: #f4f8fc;
-  background-image: radial-gradient(
-    115% 54% at 50% -8%,
-    rgba(186, 230, 253, 0.45) 0%,
-    rgba(244, 248, 252, 0) 68%
-  );
+  background-image:
+    radial-gradient(120% 56% at 50% -10%, rgba(186, 230, 253, 0.55) 0%, rgba(244, 248, 252, 0) 70%),
+    linear-gradient(to right, rgba(2, 132, 199, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(2, 132, 199, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 44px 44px, 44px 44px;
 }
 
 .atmosphere-engineering {
   background-color: #f9fbfd;
   background-image:
-    linear-gradient(to right, rgba(3, 105, 161, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(3, 105, 161, 0.04) 1px, transparent 1px);
-  background-size: 28px 28px;
+    linear-gradient(to right, rgba(3, 105, 161, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(3, 105, 161, 0.05) 1px, transparent 1px),
+    linear-gradient(to right, rgba(3, 105, 161, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(3, 105, 161, 0.09) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
 }
 
 .atmosphere-creative {
   background-image:
-    radial-gradient(62% 34% at 15% 6%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 72%),
-    radial-gradient(54% 30% at 85% 10%, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0) 70%),
-    linear-gradient(180deg, #d6eeff 0%, #eff8ff 42%, #ffffff 100%);
+    radial-gradient(58% 34% at 14% 7%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0) 72%),
+    radial-gradient(50% 30% at 86% 11%, rgba(255, 255, 255, 0.84) 0%, rgba(255, 255, 255, 0) 70%),
+    linear-gradient(180deg, #cbe9ff 0%, #eff8ff 42%, #ffffff 100%);
 }
 
 html[data-mode="all"] .atmosphere-all,
@@ -177,17 +180,27 @@ html[data-mode="creative"] .atmosphere-creative {
 }
 
 /* ==========================================================================
-   Typography & Editorial Surface Primitives
+   Typography & Editorial Primitives
    ========================================================================== */
 
-h1,
-h2,
-h3,
-h4,
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+}
+
 .font-editorial {
   font-family: var(--font-display);
-  letter-spacing: -0.02em;
-  color: var(--text-primary);
+  letter-spacing: -0.025em;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
 }
 
 .editorial-card {
@@ -202,37 +215,30 @@ h4,
     border-color 250ms ease,
     box-shadow 300ms ease,
     border-radius 250ms ease,
-    transform 200ms ease;
+    transform 220ms ease;
 }
 
 html[data-mode="engineering"] .editorial-card {
   box-shadow: none;
 }
 
-.editorial-card-interactive:hover {
-  box-shadow: var(--ring-surface-outer), var(--shadow-card-hover);
-}
-
-html[data-mode="engineering"] .editorial-card-interactive:hover {
-  border-color: rgba(3, 105, 161, 0.55);
-  box-shadow: none;
-}
-
-.editorial-nav {
+.editorial-nav-pill {
   background-color: var(--bg-nav);
-  border-bottom: 1px solid var(--border-hairline);
-  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.04);
-  backdrop-filter: blur(16px) saturate(140%);
-  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--border-hairline);
+  box-shadow:
+    0 6px 24px rgba(15, 23, 42, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
   transition:
     background-color 300ms ease,
     border-color 250ms ease,
+    border-radius 250ms ease,
     box-shadow 250ms ease;
 }
 
-.editorial-hairline {
-  border-color: var(--border-hairline);
-  transition: border-color 250ms ease;
+html[data-mode="engineering"] .editorial-nav-pill {
+  box-shadow: 0 2px 10px rgba(11, 19, 36, 0.05);
 }
 
 .mode-badge {
@@ -247,10 +253,9 @@ html[data-mode="engineering"] .editorial-card-interactive:hover {
     color 250ms ease;
 }
 
-/* Creative mode subtle aqua-emerald active glint */
 html[data-mode="creative"] .creative-glint-dot {
   background-color: #10b981;
-  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
 }
 
 html[data-mode="all"] .creative-glint-dot,
@@ -258,22 +263,53 @@ html[data-mode="engineering"] .creative-glint-dot {
   background-color: var(--accent-primary);
 }
 
-/* Engineering mode emphasizes monospace metadata tags */
-html[data-mode="engineering"] .tech-tag {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.01em;
-  border-radius: 3px;
-  border-color: #cbd8e6;
-  background-color: #f4f8fb;
-  color: #0b1324;
+/* ==========================================================================
+   3D Lanyard Flip & Kinetic Marquee Motion
+   ========================================================================== */
+
+.preserve-3d {
+  transform-style: preserve-3d;
 }
 
-html[data-mode="creative"] .tech-tag {
-  border-radius: 9999px;
-  background-color: rgba(255, 255, 255, 0.85);
-  border-color: rgba(14, 165, 233, 0.25);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-slow {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 42s linear infinite;
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.animate-pill-stream {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 18s linear infinite;
+}
+
+.pause-on-hover:hover .animate-ticker,
+.pause-on-hover:hover .animate-marquee-slow {
+  animation-play-state: paused;
 }
 
 /* ==========================================================================
@@ -283,12 +319,12 @@ html[data-mode="creative"] .tech-tag {
 dialog.editorial-dialog {
   margin: auto;
   padding: 0;
-  border: var(--border-surface);
+  border: 1px solid #cbd8e6;
   border-radius: var(--radius-card);
   background-color: #ffffff;
   color: var(--text-primary);
-  box-shadow: 0 24px 64px rgba(15, 23, 42, 0.22);
-  max-width: min(1040px, calc(100vw - 2rem));
+  box-shadow: 0 28px 72px rgba(11, 19, 36, 0.26);
+  max-width: min(1060px, calc(100vw - 2rem));
   max-height: calc(100dvh - 2rem);
   width: 100%;
   overflow: auto;
@@ -305,11 +341,10 @@ dialog.editorial-dialog:modal {
 dialog.editorial-dialog::backdrop {
   overflow: hidden;
   overscroll-behavior: contain;
-  background-color: rgba(11, 19, 36, 0.56);
+  background-color: rgba(11, 19, 36, 0.58);
   backdrop-filter: blur(6px);
 }
 
-/* Focus visibility */
 :focus-visible {
   outline: 2px solid var(--accent-primary);
   outline-offset: 2px;
@@ -318,6 +353,12 @@ dialog.editorial-dialog::backdrop {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .animate-marquee-slow,
+  .animate-ticker,
+  .animate-pill-stream {
+    animation: none !important;
   }
 
   *,
