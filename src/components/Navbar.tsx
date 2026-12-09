@@ -42,7 +42,7 @@ export function Navbar() {
   };
 
   return (
-    <header className="editorial-nav sticky top-0 z-50 border-b border-[var(--border-hairline)]">
+    <header className="editorial-nav sticky top-0 z-50 border-b border-[var(--border-hairline)] bg-[rgba(255,255,255,0.88)] backdrop-blur-[16px]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-4">
           {/* Left: Clean Wordmark */}

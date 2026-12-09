@@ -1,9 +1,15 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-jakarta), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --font-jakarta: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-jetbrains: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 /* ==========================================================================
@@ -78,7 +84,7 @@ html[data-mode="creative"] {
     radial-gradient(70% 40% at 50% 34%, rgba(224, 242, 254, 0.55) 0%, rgba(255, 255, 255, 0) 72%);
   --bg-surface: rgba(255, 255, 255, 0.72);
   --bg-surface-subtle: rgba(255, 255, 255, 0.56);
-  --bg-nav: rgba(255, 255, 255, 0.86);
+  --bg-nav: rgba(255, 255, 255, 0.88);
   --backdrop-blur: blur(14px) saturate(140%);
   --border-surface: 1px solid rgba(255, 255, 255, 0.85);
   --border-color-surface: rgba(255, 255, 255, 0.85);
