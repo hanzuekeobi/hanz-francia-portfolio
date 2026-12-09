@@ -17,7 +17,7 @@ export function Navbar() {
     mode === "engineering"
       ? "rounded-[4px] border-[#CBD8E6] bg-[#EEF4F9]"
       : mode === "creative"
-        ? "rounded-full border-sky-200/80 bg-sky-100/70 shadow-[inset_0_1px_2px_rgba(2,132,199,0.12)]"
+        ? "rounded-full border-sky-200/90 bg-sky-50/95 shadow-[inset_0_1px_2px_rgba(2,132,199,0.12)]"
         : "rounded-full border-[#D5E3F0] bg-[#ECF3FA]";
 
   const getOptionButtonClass = (isActive: boolean) => {
@@ -42,7 +42,7 @@ export function Navbar() {
   };
 
   return (
-    <header className="editorial-nav sticky top-0 z-40">
+    <header className="editorial-nav sticky top-0 z-50 border-b border-[var(--border-hairline)]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-4">
           {/* Left: Clean Wordmark */}

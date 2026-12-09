@@ -23,7 +23,7 @@ html[data-mode="all"] {
   );
   --bg-surface: #ffffff;
   --bg-surface-subtle: #eef5fb;
-  --bg-nav: rgba(255, 255, 255, 0.88);
+  --bg-nav: rgba(255, 255, 255, 0.9);
   --backdrop-blur: none;
   --border-surface: 1px solid #d5e3f0;
   --border-color-surface: #d5e3f0;
@@ -78,7 +78,7 @@ html[data-mode="creative"] {
     radial-gradient(70% 40% at 50% 34%, rgba(224, 242, 254, 0.55) 0%, rgba(255, 255, 255, 0) 72%);
   --bg-surface: rgba(255, 255, 255, 0.72);
   --bg-surface-subtle: rgba(255, 255, 255, 0.56);
-  --bg-nav: rgba(240, 249, 255, 0.76);
+  --bg-nav: rgba(255, 255, 255, 0.86);
   --backdrop-blur: blur(14px) saturate(140%);
   --border-surface: 1px solid rgba(255, 255, 255, 0.85);
   --border-color-surface: rgba(255, 255, 255, 0.85);
@@ -215,11 +215,13 @@ html[data-mode="engineering"] .editorial-card-interactive:hover {
 .editorial-nav {
   background-color: var(--bg-nav);
   border-bottom: 1px solid var(--border-hairline);
-  backdrop-filter: blur(12px) saturate(135%);
-  -webkit-backdrop-filter: blur(12px) saturate(135%);
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.04);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
   transition:
     background-color 300ms ease,
-    border-color 250ms ease;
+    border-color 250ms ease,
+    box-shadow 250ms ease;
 }
 
 .editorial-hairline {
